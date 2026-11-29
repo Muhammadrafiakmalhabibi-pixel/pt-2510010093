@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # P10 Larik Satu Dimensi sebagai Parameter Fungsi
 
 Folder kode Pertemuan 10 Pemrograman Terstruktur. Larik memakai daya tampung tetap (`const int MAKS`)
@@ -36,3 +37,7 @@ Folder `p10` di repository `pt-NPM` berisi `sinilai_v08.cpp`. Lihat Modul Pertem
 ## Deklarasi AI
 
 Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+=======
+# pt-2510010093
+tugas pemrograman struktur
+>>>>>>> bf4195a48779715334be2a8dc87eda40426b5185
